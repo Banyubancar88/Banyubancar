@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banyubancar Travel | Best For Your Trip</title>
+    <link rel="icon" type="image/png" href="Logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="trav.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <img src="Logo.png" alt="Banyubancar Logo">
+                <div class="logo-text">
+                    <span class="brand-name"><span class="text-blue">BANYU</span><span class="text-red">BANCAR</span></span>
+                    <span class="brand-sub">NUSANTARA</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#layanan">Layanan</a></li>
+                <li><a href="#rute">Rute</a></li>
+                <li><a href="#pemesanan">Pemesanan</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" title="Ubah Tema">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-watermark">
+            <img src="Lgo.png" alt="Watermark Background">
+        </div>
+
+        <div class="hero-content scroll-reveal">
+            <span class="hero-tag">PREMIUM TRAVEL SERVICE</span>
+            <h1 class="hero-title"><span class="text-blue">Banyu</span><span class="text-red">bancar</span> Travel</h1>
+            <h2 class="hero-subtitle">Best For Your Trip</h2>
+            <p class="hero-desc">Layanan transportasi eksekutif dengan kenyamanan armada prima dan rute terbaik demi kepuasan perjalanan Anda.</p>
+            <div class="hero-buttons">
+                <a href="#pemesanan" class="btn btn-primary">Pesan Sekarang</a>
+                <a href="https://wa.me/6282140490944" target="_blank" class="btn btn-secondary">Hubungi WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="services-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Layanan Kami</h2>
+                <p>Fasilitas kelas satu yang dirancang khusus untuk kenyamanan Anda sepanjang perjalanan.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon"><i class="fa-solid fa-box-open"></i></div>
+                    <h3>Pengiriman Paket</h3>
+                    <p>Layanan kirim paket kilat antar kota yang aman, cepat, dan terpercaya dengan sistem antar jemput langsung ke lokasi.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                    <h3>Door to Door</h3>
+                    <p>Layanan jemput di depan rumah dan antar tepat sampai ke lokasi tujuan Anda.</p>
+                </div>
+                <div class="service-card scroll-reveal">
+                    <div class="service-icon"><i class="fa-solid fa-van-shuttle"></i></div>
+                    <h3>Charter Unit</h3>
+                    <p>Penyewaan unit armada penuh untuk kebutuhan keluarga, bisnis, maupun wisata.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rute" class="routes-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2>Rute Utama</h2>
+                <p>Konektivitas rute terbaik yang menghubungkan kota-kota strategis secara tepat waktu.</p>
+            </div>
+            <div class="routes-grid scroll-reveal">
+                <div class="route-badge"><i class="fa-solid fa-map-pin"></i> Malang</div>
+                <div class="route-badge"><i class="fa-solid fa-map-pin"></i> Gresik</div>
+                <div class="route-badge"><i class="fa-solid fa-map-pin"></i> Lamongan</div>
+                <div class="route-badge"><i class="fa-solid fa-map-pin"></i> Paciran</div>
+                <div class="route-badge"><i class="fa-solid fa-map-pin"></i> Tuban</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pemesanan" class="booking-section">
+        <div class="container">
+            <div class="booking-wrapper glassmorphism scroll-reveal">
+                <div class="booking-header">
+                    <h2><i class="fa-solid fa-ticket"></i> Form Pemesanan</h2>
+                    <p>Lengkapi data perjalanan atau pengiriman paket Anda untuk terhubung langsung ke WhatsApp Admin.</p>
+                </div>
+
+                <!-- Pilihan Tab Form -->
+                <div class="booking-tabs">
+                    <button type="button" class="tab-btn active" data-target="formPenumpang">
+                        <i class="fa-solid fa-users"></i> Pemesanan Penumpang
+                    </button>
+                    <button type="button" class="tab-btn" data-target="formPaket">
+                        <i class="fa-solid fa-box-open"></i> Pengiriman Paket
+                    </button>
+                </div>
+
+                <!-- FORM 1: PEMESANAN PENUMPANG -->
+                <form id="travelBookingForm" class="booking-form active-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="namaPemesan">Nama Pemesan</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="namaPemesan" placeholder="Nama lengkap Anda" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="noWhatsApp">Nomor WhatsApp / HP</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="noWhatsApp" placeholder="Contoh: 081234567xxx" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="tanggal">Tanggal Keberangkatan</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <input type="date" id="tanggal" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pilihanWaktu">Rute & Waktu</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-clock"></i>
+                                <select id="pilihanWaktu" required>
+                                    <option value="" disabled selected>-- Pilih Rute & Waktu --</option>
+                                    <option value="Dari Malang Jam 06:00">Dari Malang Jam 06:00</option>
+                                    <option value="Dari Malang Jam 15:00">Dari Malang Jam 15:00</option>
+                                    <option value="Dari Tuban Jam 06:00">Dari Tuban Jam 06:00</option>
+                                    <option value="Dari Tuban Jam 13:00">Dari Tuban Jam 13:00</option>
+                                    <option value="Dari Lamongan Jam 07:00">Dari Lamongan Jam 07:00</option>
+                                    <option value="Dari Lamongan Jam 14:00">Dari Lamongan Jam 14:00</option>
+                                    <option value="Dari Gresik Jam 09:00">Dari Gresik Jam 09:00</option>
+                                    <option value="Dari Gresik Jam 15:00">Dari Gresik Jam 15:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="alamatPenjemputan">Alamat Penjemputan</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <textarea id="alamatPenjemputan" rows="2" placeholder="Alamat detail penjemputan" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="alamatTujuan">Alamat Tujuan</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <textarea id="alamatTujuan" rows="2" placeholder="Alamat detail lokasi tujuan" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="jumlahPenumpang">Jumlah Penumpang</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-users"></i>
+                                <input type="number" id="jumlahPenumpang" min="1" placeholder="Jumlah orang" required>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="keteranganTambahan">Keterangan Tambahan (Opsional)</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-comment-dots"></i>
+                                <textarea id="keteranganTambahan" rows="2" placeholder="Contoh: Bawaan lebih dari 1 koper, atau request seat nomor berapa"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fa-brands fa-whatsapp"></i> Kirim Pemesanan via WhatsApp</button>
+                </form>
+
+                <!-- FORM 2: PENGIRIMAN PAKET -->
+                <form id="packageBookingForm" class="booking-form" style="display: none;">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="tanggalPaket">Tanggal Pengiriman</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <input type="date" id="tanggalPaket" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="ruteWaktuPaket">Rute & Waktu</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-clock"></i>
+                                <select id="ruteWaktuPaket" required>
+                                    <option value="" disabled selected>-- Pilih Rute & Waktu --</option>
+                                    <option value="Dari Malang Jam 06:00">Dari Malang Jam 06:00</option>
+                                    <option value="Dari Malang Jam 15:00">Dari Malang Jam 15:00</option>
+                                    <option value="Dari Tuban Jam 06:00">Dari Tuban Jam 06:00</option>
+                                    <option value="Dari Tuban Jam 13:00">Dari Tuban Jam 13:00</option>
+                                    <option value="Dari Lamongan Jam 07:00">Dari Lamongan Jam 07:00</option>
+                                    <option value="Dari Lamongan Jam 14:00">Dari Lamongan Jam 14:00</option>
+                                    <option value="Dari Gresik Jam 09:00">Dari Gresik Jam 09:00</option>
+                                    <option value="Dari Gresik Jam 15:00">Dari Gresik Jam 15:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="namaPengirim">Nama Pengirim</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user"></i>
+                                <input type="text" id="namaPengirim" placeholder="Nama lengkap pengirim" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="noHpPengirim">No HP Pengirim</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="noHpPengirim" placeholder="Contoh: 081234567xxx" required>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="alamatPengirim">Alamat Pengirim</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <textarea id="alamatPengirim" rows="2" placeholder="Alamat detail penjemputan paket" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="namaPenerima">Nama Penerima</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-user-check"></i>
+                                <input type="text" id="namaPenerima" placeholder="Nama lengkap penerima" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="noHpPenerima">No HP Penerima</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-phone"></i>
+                                <input type="tel" id="noHpPenerima" placeholder="Contoh: 081234567xxx" required>
+                            </div>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="alamatPenerima">Alamat Penerima</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                                <textarea id="alamatPenerima" rows="2" placeholder="Alamat detail tujuan paket" required></textarea>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="ukuranPaket">Ukuran Paket (P x L x T)</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-ruler-combined"></i>
+                                <input type="text" id="ukuranPaket" placeholder="Contoh: 30 x 20 x 15 cm" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="isiPaket">Isi Paket</label>
+                            <div class="input-wrapper">
+                                <i class="fa-solid fa-box"></i>
+                                <input type="text" id="isiPaket" placeholder="Contoh: Dokumen / Pakaian / Makanan" required>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit"><i class="fa-brands fa-whatsapp"></i> Kirim Paket via WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text scroll-reveal">
+                    <span class="sub-title">TENTANG KAMI</span>
+                    <h2>PT BANYUBANCAR NUSANTARA</h2>
+                    <p>Kami adalah penyedia jasa travel profesional berkomitmen tinggi yang siap melayani mobilitas Anda dengan mengedepankan keamanan serta ketepatan waktu. Melalui manajemen modern dan armada terawat, kami memastikan perjalanan Anda terasa
+                        nyaman di setiap kilometer.</p>
+                </div>
+
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h3>Banyubancar Travel</h3>
+                <p>Menyediakan layanan perjalanan terbaik, nyaman, and aman di kelasnya.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1bitbJQHjN/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/banyubancar?igsh=MTl6ZTl0cm40MDFiYg==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@banyubancar?_r=1&_t=ZS-96alEZoc55x" target="_blank" class="tiktok-link"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#rute">Rute</a></li>
+                    <li><a href="#pemesanan">Pemesanan</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak</h4>
+                <p><i class="fa-solid fa-phone"></i> +62 821-4049-0944</p>
+                <p><i class="fa-solid fa-envelope"></i> info@banyubancartravel.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PT Banyubancar Nusantara. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/6282140490944" target="_blank" class="floating-wa" title="Hubungi Admin">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="trav.js"></script>
+</body>
+
+</html>
