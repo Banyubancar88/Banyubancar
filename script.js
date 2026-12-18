@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function() {
 
     // ==========================================
-    // 1. DARK / LIGHT THEME TOGGLE (Default Light)
+    // 1. DARK / LIGHT THEME TOGGLE (Default: Putih/Light)
     // ==========================================
     const themeToggleBtn = document.getElementById("theme-toggle");
     const themeIcon = themeToggleBtn.querySelector("i");
@@ -175,4 +175,3 @@ Mohon informasi biaya dan jadwal penjemputannya. Terima kasih!`;
     });
 
 });
-```[cite: 3]
