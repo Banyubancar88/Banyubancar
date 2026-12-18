@@ -1,13 +1,16 @@
 document.addEventListener("DOMContentLoaded", function() {
 
     // ==========================================
-    // 1. DARK / LIGHT THEME TOGGLE (Moon to Sun)
+    // 1. DARK / LIGHT THEME TOGGLE (Default Light)
     // ==========================================
     const themeToggleBtn = document.getElementById("theme-toggle");
     const themeIcon = themeToggleBtn.querySelector("i");
 
     const currentTheme = localStorage.getItem("theme");
-    if (currentTheme === "light") {
+    if (currentTheme === "dark") {
+        document.body.classList.remove("light-theme");
+        themeIcon.classList.replace("fa-sun", "fa-moon");
+    } else {
         document.body.classList.add("light-theme");
         themeIcon.classList.replace("fa-moon", "fa-sun");
     }
@@ -172,3 +175,4 @@ Mohon informasi biaya dan jadwal penjemputannya. Terima kasih!`;
     });
 
 });
+```[cite: 3]
