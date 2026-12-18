@@ -1,16 +1,13 @@
 document.addEventListener("DOMContentLoaded", function() {
 
     // ==========================================
-    // 1. DARK / LIGHT THEME TOGGLE (Default: Putih/Light)
+    // 1. DARK / LIGHT THEME TOGGLE (Moon to Sun)
     // ==========================================
     const themeToggleBtn = document.getElementById("theme-toggle");
     const themeIcon = themeToggleBtn.querySelector("i");
 
     const currentTheme = localStorage.getItem("theme");
-    if (currentTheme === "dark") {
-        document.body.classList.remove("light-theme");
-        themeIcon.classList.replace("fa-sun", "fa-moon");
-    } else {
+    if (currentTheme === "light") {
         document.body.classList.add("light-theme");
         themeIcon.classList.replace("fa-moon", "fa-sun");
     }
@@ -114,7 +111,7 @@ document.addEventListener("DOMContentLoaded", function() {
         const keterangan = document.getElementById("keteranganTambahan").value || "-";
 
         const pesan =
-            `Halo Admin Banyubancar Travel, saya ingin *Pesan Travel (Penumpang)*:
+`Halo Admin Banyubancar Travel, saya ingin *Pesan Travel (Penumpang)*:
 
 *Nama Pemesan:* ${nama}
 *No. WhatsApp:* ${wa}
@@ -149,7 +146,7 @@ Mohon konfirmasi ketersediaan kursinya. Terima kasih!`;
         const isi = document.getElementById("isiPaket").value;
 
         const pesan =
-            `Halo Admin Banyubancar Travel, saya ingin *Kirim Paket*:
+`Halo Admin Banyubancar Travel, saya ingin *Kirim Paket*:
 
 *Tanggal:* ${tanggal}
 *Rute & Waktu:* ${ruteWaktu}
