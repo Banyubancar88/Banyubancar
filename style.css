@@ -81,9 +81,7 @@ a {
     padding: 80px 0;
 }
 
-
 /* WARNA TEKS BANYU (BIRU) & BANCAR (MERAH) */
-
 .text-blue {
     color: var(--primary-blue);
 }
@@ -523,6 +521,7 @@ body.light-theme .hero-watermark {
     font-size: 0.9rem;
 }
 
+/* STYLE TAB FORM PEMESANAN (PENUMPANG / PAKET) */
 .booking-tabs {
     display: flex;
     justify-content: center;
@@ -614,137 +613,159 @@ body.light-theme .hero-watermark {
 }
 
 .input-wrapper textarea {
-    resize: vertical;
+    resize: none;
 }
 
 .input-wrapper input:focus,
 .input-wrapper select:focus,
 .input-wrapper textarea:focus {
     border-color: var(--primary-blue);
-    box-shadow: 0 0 0 3px rgba(18, 130, 201, 0.15);
+    background: var(--bg-card);
+    box-shadow: 0 0 10px rgba(18, 130, 201, 0.15);
+}
+
+.input-wrapper input:focus+i,
+.input-wrapper select:focus+i,
+.input-wrapper textarea:focus+i {
+    color: var(--primary-blue);
+}
+
+body.light-theme .input-wrapper select option {
+    background-color: #ffffff;
+    color: #1e272e;
+}
+
+body:not(.light-theme) .input-wrapper select option {
+    background-color: #161920;
+    color: #ffffff;
 }
 
 .btn-submit {
     width: 100%;
     padding: 16px;
-    border: none;
-    border-radius: 10px;
     background: linear-gradient(135deg, #25d366, #128c7e);
-    color: #ffffff;
-    font-family: 'Poppins', sans-serif;
+    border: none;
+    border-radius: 8px;
+    color: white;
     font-size: 1rem;
     font-weight: 600;
+    letter-spacing: 0.5px;
     cursor: pointer;
     display: flex;
-    align-items: center;
     justify-content: center;
-    gap: 10px;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.2);
     transition: var(--transition);
-    box-shadow: 0 8px 20px rgba(37, 211, 102, 0.25);
 }
 
 .btn-submit:hover {
     transform: translateY(-2px);
-    box-shadow: 0 12px 25px rgba(37, 211, 102, 0.35);
+    box-shadow: 0 12px 30px rgba(37, 211, 102, 0.35);
 }
 
 
 /* ==========================================================================
-   ABOUT SECTION (UKURAN LOGO SUDAH DIRAPIKAN)
+   ABOUT COMPONENT (LOGO TRANSPARAN FIX)
    ========================================================================== */
 
 .about-section {
     background-color: var(--bg-card);
+    transition: var(--transition);
 }
 
 .about-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1.2fr 0.8fr;
     gap: 50px;
     align-items: center;
 }
 
 .about-text .sub-title {
+    color: var(--primary-red);
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 3px;
-    color: var(--primary-red);
-    display: inline-block;
+    display: block;
     margin-bottom: 10px;
 }
 
 .about-text h2 {
     font-size: 2.2rem;
-    font-weight: 700;
     margin-bottom: 20px;
-    color: var(--text-main);
 }
 
 .about-text p {
     color: var(--text-secondary);
+    font-size: 1rem;
     line-height: 1.8;
-    font-size: 0.95rem;
+    font-weight: 300;
 }
 
 .about-visual {
     display: flex;
     justify-content: center;
-    align-items: center;
 }
 
 .about-logo-img {
-    width: 100%;
-    max-width: 240px;
-    /* Ubah angka ini jika ingin lebih kecil (misal 180px - 220px) */
+    max-width: 80%;
     height: auto;
-    object-fit: contain;
+    transition: var(--transition);
+    animation: floating 4s infinite ease-in-out;
+}
+
+body:not(.light-theme) .about-logo-img {
+    mix-blend-mode: screen;
+    filter: drop-shadow(0 10px 25px rgba(18, 130, 201, 0.2));
+}
+
+body.light-theme .about-logo-img {
+    mix-blend-mode: multiply;
+    filter: contrast(110%) brightness(100%);
 }
 
 
 /* ==========================================================================
-   FOOTER & FLOATING WHATSAPP
+   FOOTER COMPONENT
    ========================================================================== */
 
 .footer {
     background-color: var(--footer-bg);
-    color: #ffffff;
-    padding-top: 20px;
+    border-top: 1px solid var(--glass-border);
+    color: white;
 }
 
 .footer-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: 1.5fr 1fr 1.5fr;
     gap: 40px;
-    padding-bottom: 50px;
+    padding: 60px 0;
 }
 
 .footer-info h3 {
-    font-size: 1.4rem;
     margin-bottom: 15px;
+    font-size: 1.4rem;
 }
 
-.footer-info p,
-.footer-contact p {
+.footer-info p {
     color: #b2bec3;
     font-size: 0.9rem;
-    line-height: 1.7;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 .social-icons {
     display: flex;
-    gap: 12px;
-    margin-top: 20px;
+    gap: 15px;
 }
 
 .social-icons a {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.08);
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.05);
     display: flex;
     align-items: center;
     justify-content: center;
+    border-radius: 50%;
     transition: var(--transition);
 }
 
@@ -753,14 +774,21 @@ body.light-theme .hero-watermark {
     transform: translateY(-3px);
 }
 
+.social-icons a.tiktok-link:hover {
+    background: #010101;
+    color: #fe2c55;
+    text-shadow: 2px 2px #25f4ee, -2px -2px #fe2c55;
+    box-shadow: 0 0 10px rgba(254, 44, 85, 0.5);
+}
+
 .footer-links h4,
 .footer-contact h4 {
+    margin-bottom: 20px;
     font-size: 1.1rem;
-    margin-bottom: 18px;
 }
 
 .footer-links ul li {
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .footer-links ul li a {
@@ -771,87 +799,201 @@ body.light-theme .hero-watermark {
 
 .footer-links ul li a:hover {
     color: var(--primary-blue);
+    padding-left: 5px;
 }
 
-.footer-contact i {
+.footer-contact p {
+    color: #b2bec3;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-contact p i {
     color: var(--primary-blue);
-    margin-right: 10px;
 }
 
 .footer-bottom {
     text-align: center;
-    padding: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-    color: #8395a7;
-    font-size: 0.85rem;
+    padding: 25px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.4);
 }
+
+
+/* ==========================================================================
+   FLOATING ACTIONS & ANIMATIONS
+   ========================================================================== */
 
 .floating-wa {
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width: 58px;
-    height: 58px;
-    background: #25d366;
-    color: #ffffff;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.8rem;
-    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+    font-size: 2rem;
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
     z-index: 999;
     transition: var(--transition);
 }
 
 .floating-wa:hover {
-    transform: scale(1.1);
+    transform: scale(1.1) rotate(15deg);
+}
+
+@keyframes floating {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+@keyframes bounce {
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.animate-bounce {
+    animation: bounce 2s infinite;
+}
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
 }
 
 
 /* ==========================================================================
-RESPONSIVE (MOBILE)
+   RESPONSIVE DESIGN (MOBILE & TABLET)
    ========================================================================== */
+
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    .hero-subtitle {
+        font-size: 1.4rem;
+    }
+    .about-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
 
 @media (max-width: 768px) {
     .menu-toggle {
         display: block;
     }
+    .menu-toggle.is-active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-toggle.is-active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .menu-toggle.is-active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
     .nav-links {
         position: fixed;
-        top: 70px;
+        top: 75px;
         left: -100%;
         width: 100%;
-        background: var(--navbar-bg);
+        height: calc(100vh - 75px);
+        background: var(--bg-card);
         flex-direction: column;
         align-items: center;
-        padding: 30px 0;
-        transition: var(--transition);
+        padding-top: 50px;
+        transition: 0.5s ease;
     }
     .nav-links.active {
         left: 0;
     }
-    .hero-title {
-        font-size: 2.5rem;
+
+    /* Penyesuaian Logo & Teks Navbar di HP */
+    .nav-logo img {
+        height: 36px;
+        width: auto;
     }
-    .hero-subtitle {
-        font-size: 1.2rem;
+    .brand-name {
+        font-size: 1rem;
+    }
+    .brand-sub {
+        font-size: 0.55rem;
         letter-spacing: 3px;
     }
-    .form-grid,
-    .about-grid {
+
+    /* Penyesuaian Judul Hero di HP */
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    .hero-subtitle {
+        font-size: 1.1rem;
+        letter-spacing: 3px;
+    }
+
+    /* Penyesuaian Tombol di HP agar tidak kepanjangan */
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 240px;
+        justify-content: center;
+        padding: 12px 24px;
+    }
+
+    /* Penyesuaian Logo Bagian Bawah (Tentang Kami) di HP */
+    .about-logo-img {
+        max-width: 180px;
+        width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .form-grid {
         grid-template-columns: 1fr;
     }
     .form-group.full-width {
-        grid-column: span 1;
+        grid-column: unset;
     }
     .booking-wrapper {
         padding: 30px 20px;
     }
-    .about-text {
-        text-align: center;
-    }
-    .about-logo-img {
-        max-width: 180px;
+    .footer-grid {
+        grid-template-columns: 1fr;
     }
 }
